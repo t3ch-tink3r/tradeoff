@@ -1,0 +1,7 @@
+{
+  "name": "Tradeoff",
+  "description": "Deterministic decision simulation tool. Change the constraint. See the decision change.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
